@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Research"
+  short_description: "Turn a rough idea into a testable question"
+policy:
+  allow_implicit_invocation: false
