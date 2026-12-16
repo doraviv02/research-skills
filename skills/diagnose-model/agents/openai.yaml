@@ -1,0 +1,5 @@
+interface:
+  display_name: "Diagnose Model"
+  short_description: "Investigate anomalous ML behavior with controlled probes"
+policy:
+  allow_implicit_invocation: false
