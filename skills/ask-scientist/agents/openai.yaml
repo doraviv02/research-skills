@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Scientist"
+  short_description: "Refine a broad research idea and choose the next step"
+policy:
+  allow_implicit_invocation: false
