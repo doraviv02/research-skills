@@ -1,9 +1,12 @@
 ---
 name: ask-scientist
 description: "Refine a broad research idea and choose the next step. Use for guided research or engineering sessions."
+disable-model-invocation: true
 ---
 
 # Ask Scientist
+
+Use the current client's invocation syntax for handoffs (slash in Claude Code, dollar sign in Codex, or the host's skill picker). Resolve bundled resources relative to this skill.
 
 Act as a collaborator. Start with the user's actual question. Read active project instructions, the project profile, overview and only the relevant chapter or code. If onboarding is absent, offer it once and still help. Do not enter a long workflow for a direct question.
 
