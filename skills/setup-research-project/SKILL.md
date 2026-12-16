@@ -1,0 +1,19 @@
+---
+name: setup-research-project
+description: "Configure one research repo alongside Matt Pocock. Use on explicit onboarding or repair requests."
+disable-model-invocation: true
+---
+
+# Setup Research Project
+
+Use the current client's invocation syntax for handoffs (slash in Claude Code, dollar sign in Codex, or the host's skill picker). Resolve bundled resources relative to this skill.
+
+Work in the selected Git root only. Resolve scripts relative to this SKILL.md. Never edit global defaults, install Matt, change remotes, or publish. Keep setup resumable.
+
+1. Inspect the current branch, dirty paths, applicable instructions (including overrides), existing documentation, configs, tests, dataset metadata, run tracking and skill inventory. Avoid secrets, raw data and expensive execution. Run `python3 <skill-dir>/scripts/setup.py` from the root for a read-only inventory.
+2. Separate global availability from repo setup. Inspect Matt's installed setup-matt-pocock-skills instructions. Check for its Agent skills section, readable tracker and domain guidance, and triage guidance when triage is configured. Resolve custom locations from existing instructions. A directory alone proves nothing.
+3. If missing or partial, tell the user precisely what is missing. For user-only invocation give them this next prompt and pause the dependent setup: “setup-matt-pocock-skills Configure this repo, preserving existing decisions. Prefer AGENTS.md when offered. Show external label changes before applying.” Then resume with “setup-research-project resume”. Recommend local Markdown for a private project without an existing tracker. If unavailable, explain the dependency. Only use standalone mode when the user explicitly opts out. Do not impersonate Matt's setup or silently mark it complete.
+4. Interview one decision at a time. Summarize evidence first, recommend a default and skip settled questions. Establish the actual research question, phase, target population, immutable methods, data split, baseline and decision metric. Establish approved compute and data boundaries, tracking, explanation depth and which work merits engineering tickets. Record unknowns as open. Show the planned file changes.
+5. Use AGENTS.md as the shared source. Check for existing imports before applying. For a client with its own project rules, connect those rules to the shared source according to the client’s documented conventions and verify discovery. Claude Code uses a local @AGENTS.md import by default here. Use --no-claude when the project opts out, uses a linked CLAUDE.md, or has an equivalent import elsewhere. Run the helper with --apply after resolving the engineering setup. For verified custom layouts or explicit standalone use --custom-layout. For an existing book use --skip-book and point the managed guidance to its actual location. If an override, link or competing instructions intervene, inspect precedence and reconcile manually within the repo. Preserve unrelated edits. Never overwrite a chapter. Fill the generated profile and overview from the conversation and verified evidence, replacing generic guidance with project specifics. If Matt lives in CLAUDE.md ensure the effective AGENTS.md instructions point to its engineering section.
+6. Identify the actual training entry point. Offer to integrate runtime checks using the design-experiment verification reference. For approved integration, test a deliberately wrong estimator before training. Otherwise explicitly report that the safeguards are advisory.
+7. Review git status including new files. Verify the effective root instructions, links, book navigation, and tracker. Repeat the dry run. Report pending dependencies and the next useful question. Start a fresh agent session to load changed instructions. On rerun only reconcile drift, never reset user choices.
