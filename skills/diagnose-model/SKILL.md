@@ -1,6 +1,7 @@
 ---
 name: diagnose-model
 description: "Investigate anomalous ML behavior with controlled probes. Use for divergence, flat metrics or implausible gains."
+disable-model-invocation: true
 ---
 
 # Diagnose Model
