@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Research Project"
+  short_description: "Configure one research repo alongside Matt Pocock"
+policy:
+  allow_implicit_invocation: false
