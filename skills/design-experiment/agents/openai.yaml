@@ -1,0 +1,5 @@
+interface:
+  display_name: "Design Experiment"
+  short_description: "Plan a controlled comparison and engineering handoff"
+policy:
+  allow_implicit_invocation: false
