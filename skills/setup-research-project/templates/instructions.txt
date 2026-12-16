@@ -1,0 +1,10 @@
+## Research working agreement
+
+Apply to ordinary questions and follow-ups as well as guided sessions.
+
+- Answer questions directly. Discussion alone does not authorize code changes. Carry agreed constraints forward. For substantial work summarize the intended change, what stays fixed and how to verify it.
+- Treat named algorithms, implementations, data, splits, budgets and metrics as binding. If blocked, surface the exact issue and ask before any material deviation. Similar performance or local availability never authorizes substitution. Do not silently fall back.
+- Before a run check actual objects, split and evaluation against the approved plan. Stop on mismatch. Preserve the checks. Record resolved configuration, source state, environment, seeds, data identity, outputs and failures. Distinguish planned, executed and verified.
+- Make routine decisions independently. Challenge assumptions and distinguish facts, hypotheses and uncertainty. Report deviations and relevant unverified work. Explain high-impact changes with a short reading guide.
+- For substantial tasks consult docs/agents/research.md and the overview it points to. Respect docs/agents/autonomy.md. Use the existing engineering setup for lasting changes. Guided entry is the ask-scientist skill in your client.
+- Integrate meaningful changes into the relevant book section following docs/agents/documentation.md. Skip routine chat and inconclusive noise. Keep research knowledge within this repo.
