@@ -1,0 +1,15 @@
+project:
+  type: book
+book:
+  title: "Research handbook"
+  chapters:
+    - index.qmd
+    - architecture.qmd
+    - evaluation.qmd
+    - findings.qmd
+format:
+  html:
+    theme: cosmo
+    toc: true
+execute:
+  enabled: false

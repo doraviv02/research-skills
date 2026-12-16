@@ -1,0 +1,16 @@
+# Architecture
+
+Replace the illustrative flow with the verified implementation. Explain why each transformation exists.
+
+```{mermaid}
+flowchart LR
+  A[Sample] --> B[Transform]
+  B --> C[Model]
+  C --> D[Prediction]
+```
+
+::: {.callout-note collapse="true"}
+## Trace one example
+
+Follow one ID from input to output. Include shapes, units, learned parameters, and links to the critical functions.
+:::

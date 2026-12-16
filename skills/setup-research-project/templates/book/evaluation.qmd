@@ -1,0 +1,9 @@
+# Evaluation
+
+## What the score means
+
+Define the independent unit, target, denominator, direction and one manually checked example.
+
+## Valid comparisons
+
+Explain split provenance, leakage checks, baseline budget, uncertainty, failure slices and held-out evaluation rules.

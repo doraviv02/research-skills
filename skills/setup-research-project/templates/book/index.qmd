@@ -1,0 +1,19 @@
+# Project overview {.unnumbered}
+
+## Question and decision
+
+State the decision, who it affects and which uncertainty matters most.
+
+## Current approach
+
+Explain the baseline in plain language. Link to [architecture](architecture.qmd) and [evaluation](evaluation.qmd).
+
+## Evidence and limitations
+
+No result has been verified in this template. Replace this text with the strongest [finding](findings.qmd), its limits and the observation that would reverse the decision.
+
+## Roadmap
+
+| Open question | Current evidence | Next discriminating test |
+|---|---|---|
+| Is the baseline reproducible? | Pending review | Replay a fixed example |

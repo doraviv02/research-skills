@@ -1,0 +1,7 @@
+# Findings
+
+Group comparisons by research question. Explain the current decision, conflicting evidence and the most important remaining limitation.
+
+| Approach | Metric and units | Uncertainty | Evidence |
+|---|---|---|---|
+| Baseline | Pending | Unknown | No verified run yet |
