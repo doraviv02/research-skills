@@ -1,0 +1,5 @@
+interface:
+  display_name: "Interpret Results"
+  short_description: "Synthesize runs into a decision with uncertainty"
+policy:
+  allow_implicit_invocation: false
