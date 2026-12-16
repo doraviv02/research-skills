@@ -1,6 +1,7 @@
 ---
 name: grill-research
 description: "Turn a rough idea into a testable question. Use for uncertain hypotheses and competing explanations."
+disable-model-invocation: true
 ---
 
 # Grill Research
