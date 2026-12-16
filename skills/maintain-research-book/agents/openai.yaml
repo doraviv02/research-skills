@@ -1,0 +1,5 @@
+interface:
+  display_name: "Maintain Research Book"
+  short_description: "Revise the living project book by concept"
+policy:
+  allow_implicit_invocation: false
