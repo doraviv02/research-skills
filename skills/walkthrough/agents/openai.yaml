@@ -1,0 +1,5 @@
+interface:
+  display_name: "Walkthrough"
+  short_description: "Explain a codebase, trace one sample or quiz the reader"
+policy:
+  allow_implicit_invocation: false
